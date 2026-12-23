@@ -71,7 +71,7 @@ More generally,
 
 ```math
 \mathrm{Var}\left(\sum_i a_iU_i\right)
-=\sum_i a_i^2\mathrm{Var}(U_i)+2\sum_{i<j}a_ia_j\mathrm{Cov}(U_i,U_j).
+=\sum_i a_i^2\mathrm{Var}(U_i)+2\sum_{i\lt j}a_ia_j\mathrm{Cov}(U_i,U_j).
 ```
 
 Independence implies zero covariance (the converse is not generally true).
@@ -222,7 +222,7 @@ For $N=20$, $\alpha=.05$, $c=t_{19,.975}\approx2.093024$.
 
 The probability statement above is correct. The subtlety is that $\bar B$ and $S$ are random variables, whereas $\mu$ is a fixed parameter in the frequentist model.
 
-More formally, for each fixed $\mu$ and $\tau>0$,
+More formally, for each fixed $\mu$ and $\tau\gt 0$,
 
 ```math
 P_{\mu,\tau}\{\mathbf B:\mu\in C(\mathbf B)\}=.95.
@@ -611,7 +611,7 @@ Keep the intercept in the matrix supplied to the auxiliary regression, but do no
 
 ## 10. Singular values and condition numbers
 
-Let the thin SVD of a full-column-rank design be $X=U\Sigma V^\top$, with singular values $s_1\ge\cdots\ge s_p>0$. Then
+Let the thin SVD of a full-column-rank design be $X=U\Sigma V^\top$, with singular values $s_1\ge\cdots\ge s_p\gt 0$. Then
 
 ```math
 X^\top X=V\Sigma^2V^\top,\qquad
